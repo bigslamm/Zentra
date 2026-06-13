@@ -1,0 +1,51 @@
+{
+    "products":[
+    {
+    "id": 1,
+    "name": "Nike Air Max11",
+    "price": 120,
+    "description": "Comfortable running shoe",
+    "ratings": 3,
+    "category": "Men's Clothing",
+    "image":"/product-images/Shirt.png"
+    },
+     {
+    "id": 2,
+    "name": "Adidas Runner12",
+    "price": 90,
+    "description": "Lightweight sneaker",
+    "ratings": 1,
+    "category": "Men's Clothing",
+    "image":"/product-images/Shirt.png"
+    },
+     {
+    "id": 3,
+    "name": "Puma Flex13",
+    "price": 200,
+    "description": "BasketBall sneaker",
+    "ratings": 4,
+    "category": "Men's Clothing",                       
+    "image":"/product-images/Shirt.png"
+    },
+     {
+    "id": 4,
+    "name": "Jordan Retro14",
+    "price": 180,
+    "description": "Daily wear Shoe",
+    "ratings": 3,
+    "category": "Men's Clothing",
+    "image":"/product-images/Shirt.png"
+    },
+    
+    {
+    "id": 5,
+    "name": "Jordan Retro",
+    "price": 150,
+    "description": "Classic Street Shoe",
+    "ratings": 5,
+    "category": "Men's Clothing",
+    "image":"/product-images/Shirt.png"
+    }
+]
+  
+}

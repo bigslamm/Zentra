@@ -1,0 +1,40 @@
+{
+    "products":[
+    {
+    "id": 1,
+    "title": "Nike Air Max",
+    "price": 120,
+    "desciption": "Comfortable running shoe",
+    "ratings": [2, 3, 4, 5, 6]
+    },
+     {
+    "id": 2,
+    "title": "Adidas Runner",
+    "price": 90,
+    "desciption": "Lightweight sneaker",
+    "ratings": [2, 3, 4, 5, 6]
+    },
+     {
+    "id": 3,
+    "title": "Puma Flex",
+    "price": 200,
+    "desciption": "BasketBall sneaker",
+    "ratings": [2, 3, 4, 5, 6]
+    },
+     {
+    "id": 4,
+    "title": "Jordan Retro",
+    "price": 180,
+    "desciption": "Daily wear Shoe",
+    "ratings": [2, 3, 4, 5, 6]
+    },
+    {
+    "id": 5,
+    "title": "Jordan Retro",
+    "price": 150,
+    "desciption": "Classic Street Shoe",
+    "ratings": [2, 3, 4, 5, 6]
+    }
+]
+  
+}
