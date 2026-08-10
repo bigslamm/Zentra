@@ -164,4 +164,4 @@ function useProducts() {
   return context;
 }
 
-export { ProductsProvider, useProducts };
+// export { ProductsProvider, useProducts };

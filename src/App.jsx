@@ -1,30 +1,42 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
 import HomePage from "./pages/HomePage";
 import Login from "./pages/LoginPage";
 import ProductPage from "./pages/ProductPage";
 import Help from "./pages/Help";
 import PageNotFound from "./pages/PageNotFound";
-import ProductDescription from "./pages/ProductDescription";
-import { ProductsProvider } from "./contexts/ProductsContext";
+import CartPage from "./pages/CartPage";
+import OrderPage from "./pages/OrderPage";
+import GlobalStyles from "./styles/GlobalStyles";
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 60 * 1000,
+    },
+  },
+});
 
 export default function App() {
   return (
-    <ProductsProvider>
+    <QueryClientProvider client={queryClient}>
+      <ReactQueryDevtools initialIsOpen={false} />
+      <GlobalStyles />
       <BrowserRouter>
         <Routes>
-          <Route index path="home" element={<HomePage />} />
+          <Route index element={<HomePage />} />
           <Route path="home" element={<HomePage />} />
           <Route path="login" element={<Login />} />
           <Route path="product" element={<ProductPage />} />
-          <Route path="/productdescription/:id" element={<ProductDescription />} />
-          
           <Route />
           <Route path="help" element={<Help />} />
+          <Route path="cart" element={<CartPage />} />
+          <Route path="order" element={<OrderPage />} />
           <Route path="*" element={<PageNotFound />} />
         </Routes>
       </BrowserRouter>
-    </ProductsProvider>
+    </QueryClientProvider>
   );
 }
 

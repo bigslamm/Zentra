@@ -1,16 +1,17 @@
-import { CategoryTabs } from "../components/CategoryTabs";
-import HeroBanner from "../components/HeroBanner";
-import PagNav from "../components/PageNav";
-import ProductGrid from "../components/ProductGrid";
-
-
+// import { CategoryTabs } from "../features/products/FilterOperations";
+import { FilterOperations } from "../features/products/FilterOperations";
+import HeroBanner from "../ui/HeroBanner";
+import PagNav from "../ui/PageNav";
+import ProductGrid from "../features/products/ProductGrid";
 
 export default function ProductPage() {
   return (
     <div>
+      <FilterOperations />
       <PagNav />
       <HeroBanner />
-      <CategoryTabs />
+      {/* <CategoryTabs /> */}
+      {/* <ProductGrid /> */}
       <ProductGrid/>
     </div>
   );

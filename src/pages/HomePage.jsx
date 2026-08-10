@@ -1,6 +1,6 @@
-import HeroSection from "../components/HeroSection";
-import NewArrivals from "../components/NewArrivals";
-import PagNav from "../components/PageNav";
+import HeroSection from "../ui/HeroSection";
+import NewArrivals from "../ui/NewArrivals";
+import PagNav from "../ui/PageNav";
 
 export default function HomePage() {
   return (
@@ -18,8 +18,6 @@ export default function HomePage() {
 
 // import Heroimg from "./images/hero/Hero-img.svg";
 // import Bag from "./images/product-images/bag.svg"
-
-
 
 // export default function HomePage() {
 //   return (
