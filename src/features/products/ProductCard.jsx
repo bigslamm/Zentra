@@ -19,6 +19,7 @@ export default function ProductCard({ product }) {
   const dispatch = useDispatch();
 
   const { name, description, category, price, imageUrl: image, id } = product;
+  console.log(product, "loll");
 
   function handleAddToCart() {
     const newItem = {

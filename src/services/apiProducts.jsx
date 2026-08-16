@@ -3,7 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 
 export async function getProducts() {
   const { data, error } = await supabase.from("products").select("*");
-    console.log(data, "lol");
+    // console.log(data, "lol");
 
   if (error) {
     console.error(error);

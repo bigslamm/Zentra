@@ -14,15 +14,6 @@ export const Grid = styled.div`
   grid-template-columns: repeat(4, 1fr);
   gap: 2rem;
   height: 100rem;
-
-  /* @media (max-width: 992px) {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @media (max-width: 640px) {
-    grid-template-columns: 1fr;
-  }
-*/
 `;
 
 export default function ProductGrid() {
