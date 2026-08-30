@@ -1,6 +1,6 @@
 import { formatCurrency } from "../../utils/helpers";
 import DeleteItem from "./DeleteItem";
-import UpdateItemQuantity from "./updateItemQuantity";
+import UpdateItemQuantity from "./UpdateItemQuantity";
 import { useSelector } from "react-redux";
 import { getCurrentQuantityById } from "./CartSlice.jsx";
 import { Link } from "react-router-dom";
