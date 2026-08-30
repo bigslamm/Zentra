@@ -2,7 +2,7 @@ import { configureStore } from "@reduxjs/toolkit";
 
 import useReducer from "./features/user/userSlice";
 
-import cartSlice from "./features/cart/cartSlice.jsx";
+import cartSlice from "./features/cart/CartSlice.jsx";
 
 const store = configureStore({
   reducer: {

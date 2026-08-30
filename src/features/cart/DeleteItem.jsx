@@ -1,6 +1,6 @@
 // import Button from '../../ui/Button';
-import { deleteItem } from './cartSlice';
-import { useDispatch } from 'react-redux';
+import { deleteItem } from "./CartSlice";
+import { useDispatch } from "react-redux";
 
 export default function DeleteItem({ productId }) {
   const dispatch = useDispatch();

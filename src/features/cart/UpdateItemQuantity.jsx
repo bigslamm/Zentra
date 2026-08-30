@@ -1,6 +1,6 @@
 // import Button from '../../ui/Button';
 import { useDispatch } from "react-redux";
-import { increaseItemQuantity, decreaseItemQuantity } from "./cartSlice";
+import { increaseItemQuantity, decreaseItemQuantity } from "./CartSlice";
 import styled from "styled-components";
 
 export const QuantityWrapper = styled.div`

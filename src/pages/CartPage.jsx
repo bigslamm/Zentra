@@ -2,8 +2,8 @@ import { useSelector } from "react-redux";
 import { useDispatch } from "react-redux";
 import { formatCurrency } from "../utils/helpers";
 import CartItem from "../features/cart/cartItem";
-import { getCart } from "../features/cart/cartSlice";
-import { clearCart } from "../features/cart/cartSlice";
+import { getCart } from "../features/cart/CartSlice";
+import { clearCart } from "../features/cart/CartSlice";
 
 import {
   CartList,
@@ -51,9 +51,7 @@ export default function CartPage() {
           <CartItem item={item} key={item.productId} />
         ))}
       </CartContainer>
-      <button onClick={() => dispatch(clearCart())}>
-        Clear cart
-      </button>
+      <button onClick={() => dispatch(clearCart())}>Clear cart</button>
     </div>
   );
 }
