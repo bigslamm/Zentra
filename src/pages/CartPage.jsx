@@ -6,7 +6,6 @@ import { getCart } from "../features/cart/cartSlice";
 import { clearCart } from "../features/cart/cartSlice";
 
 import {
-  CartContainer,
   CartList,
   // CartItem,
   ProductImage,
@@ -25,6 +24,17 @@ import {
   TotalPrice,
   PaymentButton,
 } from "./CartPageStyles";
+import styled from "styled-components";
+
+export const CartContainer = styled.div`
+  max-width: 120rem;
+
+  margin: 0 auto;
+
+  padding: 5rem 4rem 8rem;
+
+  min-height: 100vh;
+`;
 export default function CartPage() {
   const username = useSelector((state) => state.user.username);
 
@@ -36,11 +46,11 @@ export default function CartPage() {
   return (
     <div>
       <h2>Hello {username} User</h2>
-      <ul>
+      <CartContainer>
         {cart.map((item) => (
           <CartItem item={item} key={item.productId} />
         ))}
-      </ul>
+      </CartContainer>
       <button onClick={() => dispatch(clearCart())}>
         Clear cart
       </button>

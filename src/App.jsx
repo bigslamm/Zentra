@@ -2,11 +2,13 @@ import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
+
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import ProductPage from "./pages/ProductPage";
 import Help from "./pages/Help";
 import PageNotFound from "./pages/PageNotFound";
+import C from "./pages/C"
 import CartPage from "./pages/CartPage";
 import OrderPage from "./pages/OrderPage";
 import GlobalStyles from "./styles/GlobalStyles";
@@ -31,6 +33,7 @@ export default function App() {
           <Route path="product" element={<ProductPage />} />
           <Route />
           <Route path="help" element={<Help />} />
+          <Route path="fakeC" element={<C />} />
           <Route path="cart" element={<CartPage />} />
           <Route path="order" element={<OrderPage />} />
           <Route path="*" element={<PageNotFound />} />

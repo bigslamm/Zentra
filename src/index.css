@@ -29,7 +29,6 @@ body {
   line-height: 1.5;
 }
 
-
 /* HomePage */
 .hero-text-box {
   margin-top: -10rem;
@@ -38,8 +37,8 @@ body {
   gap: 4rem;
   /* gap:2rem */
 }
-.full-confidence{
-  color:#8a38f5
+.full-confidence {
+  color: #8a38f5;
 }
 .hero-btn {
   display: flex;
@@ -74,7 +73,7 @@ body {
 .hero-img {
   width: 50rem;
   object-fit: cover;
-   position: relative;
+  position: relative;
   z-index: 2;
 }
 
@@ -156,7 +155,6 @@ body {
   z-index: 4;
 }
 
-
 .icon-circle {
   width: 3rem;
   height: 3rem;
@@ -176,5 +174,69 @@ body {
   height: 50rem;
   /* border-radius: 40% 60% 60% 40%; */
   border-radius: 42% 45% 51% 61%;
+}
 
+/* .hero-product {
+  height: 100vh;
+
+  background-image: url("/hero/bg.jpg");
+  background-size: cover;
+  background-position: center center;
+  position: relative;
+  background-color: #7C3AED40;
+}
+
+.overlay {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  color: white;
+  text-align: center;
+} */
+
+.hero-product {
+  position: relative;
+  height: 700px;
+  
+}
+
+.hero-img2 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.hero-product::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: #7c3aed40;
+}
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.overlay-h2{
+  font-size: 3rem;
+}
+
+
+
+.overlay-p{
+  font-size:1.2rem;
 }

@@ -7,15 +7,10 @@ import NewArrivalsItem from "./NewArrivalsItem";
 // `;
 
 const Grid = Styled.div`
-  /* min-width: 440px; */
-  /* margin: 0rem 2rem; */
   min-width: 440px;
   padding: 0rem auto;
-
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 2rem;
-  /* height: 100rem; */
+  grid-template-columns: repeat(7, 1fr);
   `;
 const Text = Styled.p`
   font-size:1rem;
@@ -48,7 +43,7 @@ export default function NewArrivals() {
     products
       ?.slice()
       .sort((a, b) => new Date(b.created_at) - new Date(a.created_at))
-      .slice(0, 6) || [];
+      .slice(0, 7) || [];
 
   console.log(newArrivals, "nn");
 

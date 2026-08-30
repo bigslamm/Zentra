@@ -24,7 +24,15 @@ const ImageContainer = Styled.div`
   transition: all 0.25s;
 `;
 const ProductName = Styled.p`
+justify-content:center;
+align-items:center;
   
+`;
+
+const NewContainer =Styled.div`
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
 `
 export default function NewArrivalsItem({ product }) {
   const { name, description, category, price, imageUrl: image, id } = product;
@@ -32,10 +40,15 @@ export default function NewArrivalsItem({ product }) {
 
   // console.log(product, "loll");
   return (
-    <ImageContainer>
-      <NewImage src={image} alt={name}/>
-      
-      <ProductName>{name}</ProductName>
-    </ImageContainer>
+    <>
+      <NewContainer>
+        <ImageContainer>
+          <NewImage src={image} alt={name}></NewImage>
+        </ImageContainer>
+
+        <ProductName>{name}</ProductName>
+      </NewContainer>
+    
+    </>
   );
 }

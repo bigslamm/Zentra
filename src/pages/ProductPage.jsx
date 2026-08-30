@@ -7,11 +7,9 @@ import ProductGrid from "../features/products/ProductGrid";
 export default function ProductPage() {
   return (
     <div>
-      <FilterOperations />
       <PagNav />
       <HeroBanner />
-      {/* <CategoryTabs /> */}
-      {/* <ProductGrid /> */}
+      <FilterOperations />
       <ProductGrid/>
     </div>
   );
