@@ -1,14 +1,10 @@
-// import Button from "../../ui/Button";
 import { formatCurrency } from "../../utils/helpers";
 import DeleteItem from "./DeleteItem";
-// import { useSelector } from "react-redux";
 import UpdateItemQuantity from "./updateItemQuantity";
 import { useSelector } from "react-redux";
 import { getCurrentQuantityById } from "./cartSlice";
-import { ProductImage } from "../products/ProductCardStyles";
 import { Link } from "react-router-dom";
-import { getTotalCartPrice } from "./CartSlice";
-import { getTotalCartQuantity } from "./CartSlice";
+import { getTotalCartPrice, getTotalCartQuantity } from "./cartSlice";
 import styled from "styled-components";
 const CartImage = styled.img`
   vertical-align: top;
