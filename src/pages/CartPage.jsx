@@ -2,8 +2,8 @@ import { useSelector } from "react-redux";
 import { useDispatch } from "react-redux";
 import { formatCurrency } from "../utils/helpers";
 import CartItem from "../features/cart/cartItem";
-import { getCart } from "../features/cart/CartSlice";
-import { clearCart } from "../features/cart/CartSlice";
+import { getCart } from "../features/cart/CartSlice.jsx";
+import { clearCart } from "../features/cart/CartSlice.jsx";
 
 import {
   CartList,
